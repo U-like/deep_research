@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="690" viewBox="0 0 1170 690">
+<title>Как 24 ненулевых веса хранятся через 17 общих величин</title>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1170" height="690" fill="white" rx="0"/>
+<text x="36" y="51" fill="#132942" font-size="32" font-weight="700" text-anchor="start">24 ненулевых веса, 17 величин в словаре</text>
+<text x="36" y="84" fill="#38516a" font-size="19" font-weight="400" text-anchor="start">Строгая П  ·  поток 71000  ·  старт 101  ·  5 701 записей</text>
+<rect x="36" y="118" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="65" y="152" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="99" y="118" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="128" y="152" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">−52</text>
+<rect x="162" y="118" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="191" y="152" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="225" y="118" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="254" y="152" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">80</text>
+<rect x="288" y="118" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="317" y="152" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="351" y="118" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="380" y="152" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">127</text>
+<rect x="414" y="118" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="443" y="152" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="477" y="118" width="58" height="55" fill="#115bac" rx="7"/>
+<text x="506" y="152" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">−1</text>
+<rect x="540" y="118" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="569" y="152" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="603" y="118" width="58" height="55" fill="#a0480d" rx="7"/>
+<text x="632" y="152" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<rect x="666" y="118" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="695" y="152" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="729" y="118" width="58" height="55" fill="#115bac" rx="7"/>
+<text x="758" y="152" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">1</text>
+<rect x="36" y="178" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="65" y="212" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">−8</text>
+<rect x="99" y="178" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="128" y="212" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="162" y="178" width="58" height="55" fill="#a0480d" rx="7"/>
+<text x="191" y="212" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<rect x="225" y="178" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="254" y="212" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="288" y="178" width="58" height="55" fill="#465e91" rx="7"/>
+<text x="317" y="212" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">112</text>
+<rect x="351" y="178" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="380" y="212" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="414" y="178" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="443" y="212" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">−18</text>
+<rect x="477" y="178" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="506" y="212" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="540" y="178" width="58" height="55" fill="#067567" rx="7"/>
+<text x="569" y="212" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">5</text>
+<rect x="603" y="178" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="632" y="212" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="666" y="178" width="58" height="55" fill="#115bac" rx="7"/>
+<text x="695" y="212" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">−1</text>
+<rect x="729" y="178" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="758" y="212" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="36" y="238" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="65" y="272" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="99" y="238" width="58" height="55" fill="#af384f" rx="7"/>
+<text x="128" y="272" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">−26</text>
+<rect x="162" y="238" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="191" y="272" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="225" y="238" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="254" y="272" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">32</text>
+<rect x="288" y="238" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="317" y="272" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="351" y="238" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="380" y="272" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">−31</text>
+<rect x="414" y="238" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="443" y="272" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="477" y="238" width="58" height="55" fill="#465e91" rx="7"/>
+<text x="506" y="272" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">112</text>
+<rect x="540" y="238" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="569" y="272" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="603" y="238" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="632" y="272" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">15</text>
+<rect x="666" y="238" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="695" y="272" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="729" y="238" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="758" y="272" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">4</text>
+<rect x="36" y="298" width="58" height="55" fill="#7d479d" rx="7"/>
+<text x="65" y="332" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">−6</text>
+<rect x="99" y="298" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="128" y="332" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="162" y="298" width="58" height="55" fill="#067567" rx="7"/>
+<text x="191" y="332" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">−5</text>
+<rect x="225" y="298" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="254" y="332" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="288" y="298" width="58" height="55" fill="#af384f" rx="7"/>
+<text x="317" y="332" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">26</text>
+<rect x="351" y="298" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="380" y="332" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="414" y="298" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="443" y="332" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">117</text>
+<rect x="477" y="298" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="506" y="332" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="540" y="298" width="58" height="55" fill="#e1e9ef" rx="7"/>
+<text x="569" y="332" fill="#132942" font-size="18" font-weight="700" text-anchor="middle">53</text>
+<rect x="603" y="298" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="632" y="332" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="666" y="298" width="58" height="55" fill="#7d479d" rx="7"/>
+<text x="695" y="332" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">−6</text>
+<rect x="729" y="298" width="58" height="55" fill="#f5f8fa" rx="7"/>
+<text x="758" y="332" fill="#8999aa" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="812" y="118" width="320" height="235" fill="#f2f6fa" rx="12"/>
+<text x="834" y="152" fill="#132942" font-size="19" font-weight="700" text-anchor="start">Повторные вхождения</text>
+<rect x="834" y="171" width="54" height="36" fill="#115bac" rx="5"/>
+<text x="861" y="195" fill="white" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<text x="896" y="195" fill="#38516a" font-size="17" font-weight="400" text-anchor="start">× 3</text>
+<rect x="973" y="171" width="54" height="36" fill="#a0480d" rx="5"/>
+<text x="1000" y="195" fill="white" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<text x="1035" y="195" fill="#38516a" font-size="17" font-weight="400" text-anchor="start">× 2</text>
+<rect x="834" y="217" width="54" height="36" fill="#067567" rx="5"/>
+<text x="861" y="241" fill="white" font-size="17" font-weight="700" text-anchor="middle">5</text>
+<text x="896" y="241" fill="#38516a" font-size="17" font-weight="400" text-anchor="start">× 2</text>
+<rect x="973" y="217" width="54" height="36" fill="#7d479d" rx="5"/>
+<text x="1000" y="241" fill="white" font-size="17" font-weight="700" text-anchor="middle">6</text>
+<text x="1035" y="241" fill="#38516a" font-size="17" font-weight="400" text-anchor="start">× 2</text>
+<rect x="834" y="263" width="54" height="36" fill="#af384f" rx="5"/>
+<text x="861" y="287" fill="white" font-size="17" font-weight="700" text-anchor="middle">26</text>
+<text x="896" y="287" fill="#38516a" font-size="17" font-weight="400" text-anchor="start">× 2</text>
+<rect x="973" y="263" width="54" height="36" fill="#465e91" rx="5"/>
+<text x="1000" y="287" fill="white" font-size="17" font-weight="700" text-anchor="middle">112</text>
+<text x="1035" y="287" fill="#38516a" font-size="17" font-weight="400" text-anchor="start">× 2</text>
+<text x="834" y="333" fill="#132942" font-size="17" font-weight="700" text-anchor="start">13 позиций в 6 группах</text>
+<text x="36" y="388" fill="#38516a" font-size="18" font-weight="400" text-anchor="start">Одинаковый цвет означает общий модуль. Знак сохранён для каждой связи.</text>
+<rect x="36" y="416" width="1098" height="1" fill="#cbd8e4" rx="0"/>
+<text x="36" y="456" fill="#132942" font-size="23" font-weight="700" text-anchor="start">Сколько бит занимает матрица при той же записи нулей</text>
+<text x="36" y="510" fill="#132942" font-size="19" font-weight="700" text-anchor="start">Без словаря</text>
+<rect x="208" y="479" width="31" height="48" fill="#536b80" rx="3"/>
+<text x="224.0" y="509" fill="white" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<rect x="240" y="479" width="767" height="48" fill="#32639a" rx="3"/>
+<text x="624.0" y="509" fill="white" font-size="16" font-weight="700" text-anchor="middle">Веса 192</text>
+<text x="1128" y="510" fill="#132942" font-size="18" font-weight="700" text-anchor="end">25 байт</text>
+<text x="36" y="578" fill="#132942" font-size="19" font-weight="700" text-anchor="start">Со словарём</text>
+<rect x="208" y="547" width="31" height="48" fill="#536b80" rx="3"/>
+<text x="224.0" y="577" fill="white" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<rect x="240" y="547" width="275" height="48" fill="#067567" rx="3"/>
+<text x="378.0" y="577" fill="white" font-size="16" font-weight="700" text-anchor="middle">Словарь 69</text>
+<rect x="516" y="547" width="395" height="48" fill="#32639a" rx="3"/>
+<text x="714.0" y="577" fill="white" font-size="16" font-weight="700" text-anchor="middle">Ссылки 99</text>
+<rect x="912" y="547" width="95" height="48" fill="#794c91" rx="3"/>
+<text x="960.0" y="577" fill="white" font-size="16" font-weight="700" text-anchor="middle">Знаки 24</text>
+<text x="1128" y="578" fill="#132942" font-size="18" font-weight="700" text-anchor="end">25 байт</text>
+<text x="36" y="633" fill="#38516a" font-size="16" font-weight="400" text-anchor="start">Первые 8 бит в каждой полосе указывают расположение нулей. Здесь обе записи одинаковы по длине.</text>
+<text x="36" y="662" fill="#38516a" font-size="15" font-weight="400" text-anchor="start">Показана только матрица. В лимите памяти учтены также заголовки, масштаб, буферы и все остальные данные.</text>
+</g>
+</svg>
