@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="772" viewBox="0 0 980 772" role="img">
+<title>Прирост числа успешных ответов Н-3 за счёт сжатия без потерь</title>
+<rect width="980" height="772" rx="12" fill="#F6F9FC"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1A3045">
+<text x="30" y="41" font-size="25" font-weight="700" text-anchor="start">Сколько дополнительных задач воспроизвела Н-3</text>
+<text x="30" y="72" font-size="15" font-weight="400" text-anchor="start">Перемешанные задачи   ·   40 потоков × 3 инициализации   ·   28 080 байт   ·   RMSE ≤ 0,05</text>
+<text x="30" y="120" font-size="15" font-weight="650" text-anchor="start">Выбор по частям</text>
+<rect x="320" y="104" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="104" width="532.99" height="18" rx="2" fill="#008171"/>
+<text x="950" y="119" font-size="16" font-weight="650" text-anchor="end">+533,0</text>
+<text x="30" y="152" font-size="15" font-weight="400" text-anchor="start">Отражение + Zstd</text>
+<rect x="320" y="136" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="136" width="503.76" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="151" font-size="16" font-weight="650" text-anchor="end">+503,8</text>
+<text x="30" y="184" font-size="15" font-weight="400" text-anchor="start">Нейросеть + Zstd</text>
+<rect x="320" y="168" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="168" width="490.27" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="183" font-size="16" font-weight="650" text-anchor="end">+490,3</text>
+<text x="30" y="216" font-size="15" font-weight="400" text-anchor="start">Zstandard</text>
+<rect x="320" y="200" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="200" width="470.52" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="215" font-size="16" font-weight="650" text-anchor="end">+470,5</text>
+<text x="30" y="248" font-size="15" font-weight="400" text-anchor="start">Арифметическое кодирование</text>
+<rect x="320" y="232" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="232" width="427.23" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="247" font-size="16" font-weight="650" text-anchor="end">+427,2</text>
+<text x="30" y="280" font-size="15" font-weight="400" text-anchor="start">Хаффман</text>
+<rect x="320" y="264" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="264" width="341.21" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="279" font-size="16" font-weight="650" text-anchor="end">+341,2</text>
+<text x="30" y="312" font-size="15" font-weight="400" text-anchor="start">XOR + Zstd</text>
+<rect x="320" y="296" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="296" width="215.75" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="311" font-size="16" font-weight="650" text-anchor="end">+215,8</text>
+<text x="30" y="344" font-size="15" font-weight="400" text-anchor="start">Блочный доступ</text>
+<rect x="320" y="328" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="328" width="158.28" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="343" font-size="16" font-weight="650" text-anchor="end">+158,3</text>
+<text x="30" y="376" font-size="15" font-weight="400" text-anchor="start">Разности + Zstd</text>
+<rect x="320" y="360" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="360" width="147.22" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="375" font-size="16" font-weight="650" text-anchor="end">+147,2</text>
+<text x="30" y="408" font-size="15" font-weight="400" text-anchor="start">Битовые плоскости + Zstd</text>
+<rect x="320" y="392" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="392" width="138.54" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="407" font-size="16" font-weight="650" text-anchor="end">+138,5</text>
+<text x="30" y="440" font-size="15" font-weight="400" text-anchor="start">Нейросеть + RLE</text>
+<rect x="320" y="424" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="424" width="99.69" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="439" font-size="16" font-weight="650" text-anchor="end">+99,7</text>
+<text x="30" y="472" font-size="15" font-weight="400" text-anchor="start">Упаковка в 39 бит</text>
+<rect x="320" y="456" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="456" width="32.90" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="471" font-size="16" font-weight="650" text-anchor="end">+32,9</text>
+<text x="30" y="504" font-size="15" font-weight="400" text-anchor="start">RLE</text>
+<rect x="320" y="488" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="488" width="1.43" height="18" rx="2" fill="#376B9D"/>
+<text x="950" y="503" font-size="16" font-weight="650" text-anchor="end">+1,4</text>
+<text x="30" y="558" font-size="20" font-weight="700" text-anchor="start">Что даёт сжатие отдельных частей</text>
+<text x="30" y="584" font-size="14" font-weight="400" text-anchor="start">Каждый вариант проверяли отдельно. Складывать эти результаты нельзя.</text>
+<text x="30" y="624" font-size="15" font-weight="400" text-anchor="start">Таблица задач и индекс</text>
+<rect x="320" y="608" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="608" width="411.72" height="18" rx="2" fill="#9D551E"/>
+<text x="950" y="623" font-size="16" font-weight="650" text-anchor="end">+411,7</text>
+<text x="30" y="654" font-size="15" font-weight="400" text-anchor="start">Матрица проекции</text>
+<rect x="320" y="638" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="638" width="109.14" height="18" rx="2" fill="#9D551E"/>
+<text x="950" y="653" font-size="16" font-weight="650" text-anchor="end">+109,1</text>
+<text x="30" y="684" font-size="15" font-weight="400" text-anchor="start">Банк, шкалы и генератор</text>
+<rect x="320" y="668" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="668" width="2.48" height="18" rx="2" fill="#9D551E"/>
+<text x="950" y="683" font-size="16" font-weight="650" text-anchor="end">+2,5</text>
+<text x="30" y="714" font-size="15" font-weight="400" text-anchor="start">Только генератор</text>
+<rect x="320" y="698" width="550" height="18" rx="3" fill="#E0E9F1"/>
+<rect x="320" y="698" width="0.15" height="18" rx="2" fill="#9D551E"/>
+<text x="950" y="713" font-size="16" font-weight="650" text-anchor="end">+0,2</text>
+<text x="30" y="750" font-size="14" font-weight="400" text-anchor="start">За точку отсчёта взяты 4 956,875 успешного ответа без сжатия. Лучший итог — 5 489,867.</text>
+</g></svg>

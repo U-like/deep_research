@@ -1,0 +1,13 @@
+seed,case,mode,start,method,accepted,bytes,total
+71000,full,N3,101,adaptive,5628,28078,5590
+71000,full,N3,101,blocks,5241,28077,5204
+71000,full,N3,101,neural_zstd,5594,28080,5556
+81000,repeat,N3,101,adaptive,5556,28079,5511
+81000,repeat,N3,101,blocks,5178,28076,5136
+81000,repeat,N3,101,neural_zstd,5511,28079,5466
+71000,full,int8,101,adaptive,5640,28074,5614
+71000,full,int8,101,blocks,5251,28080,5225
+71000,full,int8,101,neural_zstd,5603,28079,5577
+71000,full,K,101,adaptive,5618,28077,5592
+71000,full,K,101,blocks,5232,28079,5206
+71000,full,K,101,neural_zstd,5583,28079,5557
