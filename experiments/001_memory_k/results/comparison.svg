@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="486" viewBox="0 0 940 486" role="img">
+<title>Успешно воспроизведённые задачи из 5 000</title>
+<rect width="940" height="486" rx="14" fill="#f7f9fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#162e45">
+<text x="30" y="42" font-size="25" font-weight="700">Сколько задач удалось воспроизвести из 5 000</text>
+<text x="30" y="73" font-size="16" font-weight="400">Среднее по 40 потокам и трём инициализациям  ·  RMSE ≤ 0,05</text>
+<text x="30" y="109" font-size="17" font-weight="700">Девятая форма</text>
+<text x="30" y="135" font-size="14" font-weight="400">И-2</text>
+<rect x="146" y="120" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="120" width="517.53975" height="18" rx="3" fill="#547898"/>
+<text x="815" y="135" font-size="15" font-weight="700">3 981,1</text>
+<text x="30" y="161" font-size="14" font-weight="400">К</text>
+<rect x="146" y="146" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="146" width="647.29925" height="18" rx="3" fill="#008170"/>
+<text x="815" y="161" font-size="15" font-weight="700">4 979,2</text>
+<text x="30" y="187" font-size="14" font-weight="400">Правило L2</text>
+<rect x="146" y="172" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="172" width="647.29925" height="18" rx="3" fill="#a86123"/>
+<text x="815" y="187" font-size="15" font-weight="700">4 979,2</text>
+<text x="30" y="231" font-size="17" font-weight="700">Пять новых форм по очереди</text>
+<text x="30" y="257" font-size="14" font-weight="400">И-2</text>
+<rect x="146" y="242" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="242" width="323.6935" height="18" rx="3" fill="#547898"/>
+<text x="815" y="257" font-size="15" font-weight="700">2 490,0</text>
+<text x="30" y="283" font-size="14" font-weight="400">К</text>
+<rect x="146" y="268" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="268" width="521.6055" height="18" rx="3" fill="#008170"/>
+<text x="815" y="283" font-size="15" font-weight="700">4 012,4</text>
+<text x="30" y="309" font-size="14" font-weight="400">Правило L2</text>
+<rect x="146" y="294" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="294" width="520.81575" height="18" rx="3" fill="#a86123"/>
+<text x="815" y="309" font-size="15" font-weight="700">4 006,3</text>
+<text x="30" y="353" font-size="17" font-weight="700">Тот же набор вперемешку</text>
+<text x="30" y="379" font-size="14" font-weight="400">И-2</text>
+<rect x="146" y="364" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="364" width="324.11275000000006" height="18" rx="3" fill="#547898"/>
+<text x="815" y="379" font-size="15" font-weight="700">2 493,2</text>
+<text x="30" y="405" font-size="14" font-weight="400">К</text>
+<rect x="146" y="390" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="390" width="403.75075000000004" height="18" rx="3" fill="#008170"/>
+<text x="815" y="405" font-size="15" font-weight="700">3 105,8</text>
+<text x="30" y="431" font-size="14" font-weight="400">Правило L2</text>
+<rect x="146" y="416" width="650" height="18" rx="3" fill="#e1e7ed"/>
+<rect x="146" y="416" width="411.7425" height="18" rx="3" fill="#a86123"/>
+<text x="815" y="431" font-size="15" font-weight="700">3 167,3</text>
+</g></svg>

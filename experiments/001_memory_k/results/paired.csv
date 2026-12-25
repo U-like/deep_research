@@ -1,0 +1,15 @@
+kind,order,vs,gain,low,high,wins,ties,losses
+mixed,cycle,I2,0.0,0.0,0.0,0,40,0
+mixed,random,I2,0.0,0.0,0.0,0,40,0
+overflow,cycle,I2,998.15,997.6,998.65,40,0,0
+overflow,cycle,first,0.0,0.0,0.0,0,40,0
+overflow,cycle,L2,0.0,0.0,0.0,0,40,0
+reverse,cycle,I2,968.475,954.8,981.125625,40,0,0
+reverse,cycle,first,-21.2,-34.725,-8.199375000000009,0,32,8
+reverse,cycle,L2,0.0,0.0,0.0,0,40,0
+repeat,cycle,I2,1522.4,1487.8,1556.6006249999998,40,0,0
+repeat,cycle,first,572.575,535.5,598.425625,40,0,0
+repeat,cycle,L2,6.075,-20.5,24.500624999999992,10,29,1
+repeat,random,I2,612.6,359.0654166666667,866.9387499999998,26,0,14
+repeat,random,first,658.7083333333334,478.77875000000006,844.8835416666668,32,8,0
+repeat,random,L2,-61.475,-139.325,0.4006249999999909,4,27,9
