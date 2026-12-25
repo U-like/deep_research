@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img">
+<title>Н-3 в сравнении с К и М. Сохранение знаний после восьмой формы.</title>
+<rect width="1000" height="700" fill="#F6F9FD" rx="12"/>
+<g fill="#152D44" font-family="DejaVu Sans, sans-serif">
+<text x="30" y="40" font-size="25" fill="#152D44" text-anchor="start" font-weight="700">Сколько задач модель воспроизводит из 5 000</text>
+<text x="30" y="69" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">Сложный набор вперемешку   ·   40 потоков × 3 инициализации   ·   RMSE ≤ 0,05</text>
+<rect x="206" y="93" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="93" width="406.86" height="19" fill="#738BA4" rx="3"/>
+<text x="30" y="108" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">К</text>
+<text x="955" y="108" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">3 105,8</text>
+<rect x="206" y="124" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="124" width="651.62" height="19" fill="#738BA4" rx="3"/>
+<text x="30" y="139" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">М-1 · фрагменты</text>
+<text x="955" y="139" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 974,2</text>
+<rect x="206" y="155" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="155" width="594.19" height="19" fill="#738BA4" rx="3"/>
+<text x="30" y="170" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">М-2 · адреса</text>
+<text x="955" y="170" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 535,8</text>
+<rect x="206" y="186" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="186" width="651.92" height="19" fill="#738BA4" rx="3"/>
+<text x="30" y="201" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">М-3 · int8</text>
+<text x="955" y="201" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 976,5</text>
+<rect x="206" y="217" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="217" width="616.09" height="19" fill="#738BA4" rx="3"/>
+<text x="30" y="232" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">М-4 · ссылки</text>
+<text x="955" y="232" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 703,0</text>
+<rect x="206" y="248" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="248" width="652.14" height="19" fill="#316BA6" rx="3"/>
+<text x="30" y="263" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">Н-1 · адреса</text>
+<text x="955" y="263" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 978,2</text>
+<rect x="206" y="279" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="279" width="651.92" height="19" fill="#316BA6" rx="3"/>
+<text x="30" y="294" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">Н-2 · биты</text>
+<text x="955" y="294" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 976,5</text>
+<rect x="206" y="310" width="655.00" height="19" fill="#E0E8F0" rx="3"/>
+<rect x="206" y="310" width="647.40" height="19" fill="#057E70" rx="3"/>
+<text x="30" y="325" font-size="15" fill="#152D44" text-anchor="start" font-weight="700">Н-3 · генератор</text>
+<text x="955" y="325" font-size="16" fill="#152D44" text-anchor="end" font-weight="700">4 942,0</text>
+<text x="30" y="383" font-size="22" fill="#152D44" text-anchor="start" font-weight="700">Что произойдёт, если записывать дальше</text>
+<text x="30" y="410" font-size="15" fill="#152D44" text-anchor="start" font-weight="400">Отдельная проверка   ·   2 000 знакомых задач и 12 новых форм по 250 задач</text>
+<rect x="100" y="610.0" width="842.00" height="1" fill="#D7E1EB" rx="3"/>
+<text x="85" y="615.0" font-size="13" fill="#152D44" text-anchor="end" font-weight="400">1 500</text>
+<rect x="100" y="568.5714285714286" width="842.00" height="1" fill="#D7E1EB" rx="3"/>
+<text x="85" y="573.5714285714286" font-size="13" fill="#152D44" text-anchor="end" font-weight="400">2 500</text>
+<rect x="100" y="527.1428571428571" width="842.00" height="1" fill="#D7E1EB" rx="3"/>
+<text x="85" y="532.1428571428571" font-size="13" fill="#152D44" text-anchor="end" font-weight="400">3 500</text>
+<rect x="100" y="485.7142857142857" width="842.00" height="1" fill="#D7E1EB" rx="3"/>
+<text x="85" y="490.7142857142857" font-size="13" fill="#152D44" text-anchor="end" font-weight="400">4 500</text>
+<rect x="100" y="465.0" width="842.00" height="1" fill="#D7E1EB" rx="3"/>
+<text x="85" y="470.0" font-size="13" fill="#152D44" text-anchor="end" font-weight="400">5 000</text>
+<text x="110" y="633" font-size="14" fill="#152D44" text-anchor="middle" font-weight="400">8</text>
+<text x="315" y="633" font-size="14" fill="#152D44" text-anchor="middle" font-weight="400">9</text>
+<text x="520" y="633" font-size="14" fill="#152D44" text-anchor="middle" font-weight="400">10</text>
+<text x="725" y="633" font-size="14" fill="#152D44" text-anchor="middle" font-weight="400">11</text>
+<text x="930" y="633" font-size="14" fill="#152D44" text-anchor="middle" font-weight="400">12</text>
+<text x="520" y="666" font-size="15" fill="#152D44" text-anchor="middle" font-weight="400">Сколько новых форм уже предъявлено</text>
+<rect x="30" y="432" width="23.00" height="6" fill="#316BA6" rx="3"/>
+<text x="62" y="440" font-size="14" fill="#152D44" text-anchor="start" font-weight="600">11 скрытых единиц</text>
+<polyline points="110,506.83 315,496.60 520,486.40 725,476.26 930,476.26" fill="none" stroke="#316BA6" stroke-width="3"/>
+<circle cx="110" cy="506.83" r="4" fill="#316BA6"/>
+<circle cx="315" cy="496.60" r="4" fill="#316BA6"/>
+<circle cx="520" cy="486.40" r="4" fill="#316BA6"/>
+<circle cx="725" cy="476.26" r="4" fill="#316BA6"/>
+<circle cx="930" cy="476.26" r="4" fill="#316BA6"/>
+<rect x="320" y="432" width="23.00" height="6" fill="#057E70" rx="3"/>
+<text x="352" y="440" font-size="14" fill="#152D44" text-anchor="start" font-weight="600">8 единиц, остановка</text>
+<polyline points="110,506.88 315,506.88 520,506.88 725,506.88 930,506.88" fill="none" stroke="#057E70" stroke-width="3"/>
+<circle cx="110" cy="506.88" r="4" fill="#057E70"/>
+<circle cx="315" cy="506.88" r="4" fill="#057E70"/>
+<circle cx="520" cy="506.88" r="4" fill="#057E70"/>
+<circle cx="725" cy="506.88" r="4" fill="#057E70"/>
+<circle cx="930" cy="506.88" r="4" fill="#057E70"/>
+<rect x="599" y="432" width="23.00" height="6" fill="#BC5127" rx="3"/>
+<text x="631" y="440" font-size="14" fill="#152D44" text-anchor="start" font-weight="600">8 единиц, продолжение записи</text>
+<polyline points="110,506.88 315,578.95 520,568.63 725,558.30 930,558.30" fill="none" stroke="#BC5127" stroke-width="3"/>
+<circle cx="110" cy="506.88" r="4" fill="#BC5127"/>
+<circle cx="315" cy="578.95" r="4" fill="#BC5127"/>
+<circle cx="520" cy="568.63" r="4" fill="#BC5127"/>
+<circle cx="725" cy="558.30" r="4" fill="#BC5127"/>
+<circle cx="930" cy="558.30" r="4" fill="#BC5127"/>
+</g></svg>
