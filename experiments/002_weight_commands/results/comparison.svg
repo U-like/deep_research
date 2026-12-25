@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="628" viewBox="0 0 960 628" role="img">
+<title>Воспроизведение задач при одном и нескольких переполнениях словаря</title>
+<rect width="960" height="628" rx="12" fill="#F6F9FC"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#19334C">
+<text x="28" y="42" font-size="26" font-weight="700">Сколько задач удалось воспроизвести из 5 000</text>
+<text x="28" y="72" font-size="16" font-weight="400">40 потоков × 3 инициализации   ·   RMSE ≤ 0,05   ·   лимит 28 080 байт</text>
+<text x="28" y="113" font-size="18" font-weight="700">Одна новая форма после заполнения словаря</text>
+<text x="28" y="143" font-size="15" font-weight="400">К</text>
+<rect x="153" y="127" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="127" width="657.26" height="20" rx="3" fill="#4D7393"/>
+<text x="834" y="143" font-size="16" font-weight="700">4 979,2</text>
+<text x="28" y="173" font-size="15" font-weight="400">Фрагменты</text>
+<rect x="153" y="157" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="157" width="656.75" height="20" rx="3" fill="#007D6B"/>
+<text x="834" y="173" font-size="16" font-weight="700">4 975,4</text>
+<text x="28" y="203" font-size="15" font-weight="400">Адреса</text>
+<rect x="153" y="187" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="187" width="520.95" height="20" rx="3" fill="#B75228"/>
+<text x="834" y="203" font-size="16" font-weight="700">3 946,6</text>
+<text x="28" y="233" font-size="15" font-weight="400">Прямой int8</text>
+<rect x="153" y="217" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="217" width="656.93" height="20" rx="3" fill="#6F56A3"/>
+<text x="834" y="233" font-size="16" font-weight="700">4 976,8</text>
+<text x="28" y="285" font-size="18" font-weight="700">Пять новых форм после заполнения словаря</text>
+<text x="28" y="315" font-size="15" font-weight="400">К</text>
+<rect x="153" y="299" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="299" width="529.63" height="20" rx="3" fill="#4D7393"/>
+<text x="834" y="315" font-size="16" font-weight="700">4 012,4</text>
+<text x="28" y="345" font-size="15" font-weight="400">Фрагменты</text>
+<rect x="153" y="329" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="329" width="656.86" height="20" rx="3" fill="#007D6B"/>
+<text x="834" y="345" font-size="16" font-weight="700">4 976,2</text>
+<text x="28" y="375" font-size="15" font-weight="400">Адреса</text>
+<rect x="153" y="359" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="359" width="484.82" height="20" rx="3" fill="#B75228"/>
+<text x="834" y="375" font-size="16" font-weight="700">3 672,9</text>
+<text x="28" y="405" font-size="15" font-weight="400">Прямой int8</text>
+<rect x="153" y="389" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="389" width="657.17" height="20" rx="3" fill="#6F56A3"/>
+<text x="834" y="405" font-size="16" font-weight="700">4 978,6</text>
+<text x="28" y="457" font-size="18" font-weight="700">Тот же сложный набор вперемешку</text>
+<text x="28" y="487" font-size="15" font-weight="400">К</text>
+<rect x="153" y="471" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="471" width="409.96" height="20" rx="3" fill="#4D7393"/>
+<text x="834" y="487" font-size="16" font-weight="700">3 105,8</text>
+<text x="28" y="517" font-size="15" font-weight="400">Фрагменты</text>
+<rect x="153" y="501" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="501" width="656.60" height="20" rx="3" fill="#007D6B"/>
+<text x="834" y="517" font-size="16" font-weight="700">4 974,2</text>
+<text x="28" y="547" font-size="15" font-weight="400">Адреса</text>
+<rect x="153" y="531" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="531" width="598.73" height="20" rx="3" fill="#B75228"/>
+<text x="834" y="547" font-size="16" font-weight="700">4 535,8</text>
+<text x="28" y="577" font-size="15" font-weight="400">Прямой int8</text>
+<rect x="153" y="561" width="660.00" height="20" rx="3" fill="#DFE8F0"/>
+<rect x="153" y="561" width="656.89" height="20" rx="3" fill="#6F56A3"/>
+<text x="834" y="577" font-size="16" font-weight="700">4 976,5</text>
+</g></svg>
