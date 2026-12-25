@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="656" viewBox="0 0 1140 656">
+<title>Сколько дополнительных задач удалось сохранить</title>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0.0" y="0.0" width="1140.0" height="656.0" fill="#ffffff" rx="0"/>
+<text x="36.0" y="52.0" font-size="30" fill="#112942" text-anchor="start" font-weight="700">Сколько дополнительных задач удалось сохранить</text>
+<text x="36.0" y="86.0" font-size="18" fill="#476078" text-anchor="start" font-weight="400">Разница с Н-3 после заполнения памяти  ·  28 080 байт  ·  RMSE ≤ 0,05</text>
+<text x="36.0" y="142.0" font-size="20" fill="#112942" text-anchor="start" font-weight="700">Модель</text>
+<text x="190.0" y="142.0" font-size="20" fill="#112942" text-anchor="start" font-weight="700">Последовательный поток</text>
+<text x="654.0" y="142.0" font-size="20" fill="#112942" text-anchor="start" font-weight="700">Перемешанный поток</text>
+<rect x="23.0" y="156.0" width="1094.0" height="47.0" fill="#eff5f8" rx="6"/>
+<text x="36.0" y="186.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">Н-3</text>
+<text x="278.0" y="186.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 594,8</text>
+<text x="364.0" y="186.0" font-size="17" fill="#476078" text-anchor="end" font-weight="700">0,0</text>
+<rect x="387.0" y="168.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<text x="742.0" y="186.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 489,9</text>
+<text x="828.0" y="186.0" font-size="17" fill="#476078" text-anchor="end" font-weight="700">0,0</text>
+<rect x="851.0" y="168.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<text x="36.0" y="237.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">О-1</text>
+<text x="278.0" y="237.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 596,6</text>
+<text x="364.0" y="237.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+1,9</text>
+<rect x="387.0" y="219.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="224.0" width="4.2" height="16.0" fill="#2456a8" rx="3"/>
+<text x="742.0" y="237.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 483,2</text>
+<text x="828.0" y="237.0" font-size="17" fill="#b33c23" text-anchor="end" font-weight="700">-6,7</text>
+<rect x="851.0" y="219.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="836.9" y="224.0" width="15.1" height="16.0" fill="#b33c23" rx="3"/>
+<text x="36.0" y="288.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">О-Л1</text>
+<text x="278.0" y="288.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 611,9</text>
+<text x="364.0" y="288.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+17,1</text>
+<rect x="387.0" y="270.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="275.0" width="38.5" height="16.0" fill="#2456a8" rx="3"/>
+<text x="742.0" y="288.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 543,2</text>
+<text x="828.0" y="288.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+53,4</text>
+<rect x="851.0" y="270.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="852.0" y="275.0" width="119.8" height="16.0" fill="#2456a8" rx="3"/>
+<text x="36.0" y="339.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">Н-3+</text>
+<text x="278.0" y="339.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 658,7</text>
+<text x="364.0" y="339.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+64,0</text>
+<rect x="387.0" y="321.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="326.0" width="143.6" height="16.0" fill="#007868" rx="3"/>
+<text x="742.0" y="339.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 529,7</text>
+<text x="828.0" y="339.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+39,8</text>
+<rect x="851.0" y="321.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="852.0" y="326.0" width="89.3" height="16.0" fill="#007868" rx="3"/>
+<text x="36.0" y="390.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">О-1+</text>
+<text x="278.0" y="390.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 660,5</text>
+<text x="364.0" y="390.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+65,8</text>
+<rect x="387.0" y="372.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="377.0" width="147.6" height="16.0" fill="#007868" rx="3"/>
+<text x="742.0" y="390.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 521,6</text>
+<text x="828.0" y="390.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+31,7</text>
+<rect x="851.0" y="372.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="852.0" y="377.0" width="71.1" height="16.0" fill="#007868" rx="3"/>
+<rect x="23.0" y="411.0" width="1094.0" height="47.0" fill="#e2f6ef" rx="6"/>
+<text x="36.0" y="441.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">О-Л1+</text>
+<text x="278.0" y="441.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 676,0</text>
+<text x="364.0" y="441.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+81,2</text>
+<rect x="387.0" y="423.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="428.0" width="182.3" height="16.0" fill="#007868" rx="3"/>
+<text x="742.0" y="441.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 590,1</text>
+<text x="828.0" y="441.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+100,2</text>
+<rect x="851.0" y="423.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="852.0" y="428.0" width="225.0" height="16.0" fill="#007868" rx="3"/>
+<text x="36.0" y="492.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">Н-1+</text>
+<text x="278.0" y="492.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 664,8</text>
+<text x="364.0" y="492.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+70,0</text>
+<rect x="387.0" y="474.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="479.0" width="157.2" height="16.0" fill="#007868" rx="3"/>
+<text x="742.0" y="492.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 578,1</text>
+<text x="828.0" y="492.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+88,2</text>
+<rect x="851.0" y="474.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="852.0" y="479.0" width="198.0" height="16.0" fill="#007868" rx="3"/>
+<text x="36.0" y="543.0" font-size="19" fill="#112942" text-anchor="start" font-weight="700">М-3+</text>
+<text x="278.0" y="543.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 674,1</text>
+<text x="364.0" y="543.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+79,3</text>
+<rect x="387.0" y="525.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="388.0" y="530.0" width="178.0" height="16.0" fill="#007868" rx="3"/>
+<text x="742.0" y="543.0" font-size="18" fill="#112942" text-anchor="end" font-weight="400">5 588,0</text>
+<text x="828.0" y="543.0" font-size="17" fill="#007868" text-anchor="end" font-weight="700">+98,2</text>
+<rect x="851.0" y="525.0" width="2.0" height="26.0" fill="#bfccd7" rx="0"/>
+<rect x="852.0" y="530.0" width="220.3" height="16.0" fill="#007868" rx="3"/>
+<rect x="36.0" y="577.0" width="1068.0" height="1.0" fill="#cfdae4" rx="0"/>
+<text x="36.0" y="605.0" font-size="16" fill="#476078" text-anchor="start" font-weight="400">В каждом столбце указаны среднее число успешных задач и разница с Н-3 за 120 прогонов.</text>
+<text x="36.0" y="632.0" font-size="16" fill="#476078" text-anchor="start" font-weight="400">Знак + в названии модели означает, что дополнительно применялась обратимая упаковка кодов задач.</text>
+</g>
+</svg>
